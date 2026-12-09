@@ -6,7 +6,7 @@ on:
 jobs:
   build:
     name: Build Unsigned iOS IPA
-    runs-on: xcode-27
+    runs-on: macos-latest
 
     steps:
       - name: Checkout repository
